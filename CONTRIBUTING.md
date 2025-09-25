@@ -151,9 +151,9 @@ src/
 
 如有疑问，请通过以下方式联系：
 
-- 📧 **Email**: your-email@example.com
-- 💬 **Issues**: [GitHub Issues](https://github.com/your-username/telegram-youtube-bot/issues)
-- 📱 **Telegram**: @your-telegram-username
+- 📧 **Email**: ali@linux.do
+- 💬 **Issues**: [GitHub Issues](https://github.com/quanxquan/telegram-youtube-bot/issues)
+- 📱 **Telegram**: @quanxquan
 
 ---
 

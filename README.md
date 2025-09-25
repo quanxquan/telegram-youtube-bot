@@ -301,8 +301,8 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 
 如果你有任何问题或建议，请通过以下方式联系：
 
-- 📧 Email: your-email@example.com
-- 🐛 Issues: [GitHub Issues](https://github.com/your-username/telegram-youtube-bot/issues)
+- 📧 Email: ali@linux.do
+- 🐛 Issues: [GitHub Issues](https://github.com/quanxquan/telegram-youtube-bot/issues)
 
 ---
 
